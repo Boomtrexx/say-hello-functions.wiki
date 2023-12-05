@@ -1,12 +1,12 @@
-- [Home](Home)
-- [Installation](Installation)
-- [Dokumentation](Dokumentation)
-  - [Funktionsweise](Dokumentation/Funktionsweise)
-  - [Beispiele](Dokumentation/Beispiele)
-- [Beiträge](Beiträge)
-  - [Mitwirkende](Beiträge/Mitwirkende)
-  - [Richtlinien](Beiträge/Richtlinien)
-- [Lizenz](Lizenz)
-- [Support](Support)
-  - [FAQ](Support/FAQ)
-  - [Probleme melden](Support/Probleme-melden)
+- 🏠 **Home**
+- 🚀 **Installation**
+- 📖 **Dokumentation**
+  - 🛠️ [Funktionsweise](Dokumentation/Funktionsweise)
+  - 💡 [Beispiele](Dokumentation/Beispiele)
+- 🤝 **Beiträge**
+  - 👥 [Mitwirkende](Beiträge/Mitwirkende)
+  - 📝 [Richtlinien](Beiträge/Richtlinien)
+- 📄 **Lizenz**
+- 🆘 **Support**
+  - ❓ [FAQ](Support/FAQ)
+  - 🐞 [Probleme melden](Support/Probleme-melden)
