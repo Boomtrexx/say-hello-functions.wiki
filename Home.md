@@ -6,7 +6,7 @@
 
 ## 🚀 Schnellstart
 
-Erfahre, wie du say-hello-functions in wenigen einfachen Schritten installieren und verwenden kannst. Besuche die [Installationsseite](Installation) für weitere Informationen.
+Erfahre, wie du say-hello-functions in wenigen einfachen Schritten installieren und verwenden kannst. Besuche die [Installationsseite](Installation🚀) für weitere Informationen.
 
 ## 📖 Dokumentation
 
