@@ -6,7 +6,7 @@
 - 🤝 **Beiträge**
   - 👥 [Mitwirkende](Beiträge/Mitwirkende)
   - 📝 [Richtlinien](Beiträge/Richtlinien)
-- 📄 **[Lizenz](Lizenz)**
+- 📄 **[Lizenz](MIT-Lizenz)**
 - 🆘 **Support**
   - ❓ [FAQ](Support/FAQ)
   - 🐞 [Probleme melden](Support/Probleme-melden)
