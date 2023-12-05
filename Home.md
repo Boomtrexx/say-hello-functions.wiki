@@ -18,7 +18,7 @@ Wir schätzen jede Form der Unterstützung. Schau auf der [Mitwirkenden-Seite](B
 
 ## 📄 Lizenz
 
-say-hello-functions ist unter der [MIT-Lizenz](Lizenz) verfügbar. Erfahre mehr auf der Lizenzseite.
+say-hello-functions ist unter der [MIT-Lizenz](Lizenz📄) verfügbar. Erfahre mehr auf der Lizenzseite.
 
 ## 🆘 Unterstützung
 
