@@ -1,5 +1,5 @@
 - 🏠 **[Home](Home)**
-- 🚀 **Installation**
+- 🚀 **[Installation](Installation)**
 - 📖 **Dokumentation**
   - 🛠️ [Funktionsweise](Dokumentation/Funktionsweise)
   - 💡 [Beispiele](Dokumentation/Beispiele)
