@@ -1,5 +1,3 @@
-# MIT-Lizenz 📄
-
 Dieses Projekt steht unter der MIT-Lizenz - siehe die [Lizenzdatei](https://github.com/Boomtrexx/say-hello-functions/blob/main/LICENSE) für Details.
 
 ## 📄 MIT License
