@@ -1,1 +1,12 @@
-This is My Sidebar
+- [Home](Home)
+- [Installation](Installation)
+- [Dokumentation](Dokumentation)
+  - [Funktionsweise](Dokumentation/Funktionsweise)
+  - [Beispiele](Dokumentation/Beispiele)
+- [Beiträge](Beiträge)
+  - [Mitwirkende](Beiträge/Mitwirkende)
+  - [Richtlinien](Beiträge/Richtlinien)
+- [Lizenz](Lizenz)
+- [Support](Support)
+  - [FAQ](Support/FAQ)
+  - [Probleme melden](Support/Probleme-melden)
