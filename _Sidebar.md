@@ -1,12 +1,12 @@
 - 🏠 **[Home](Home)**
 - 🚀 **[Installation](Installation🚀)**
 - 📖 **Dokumentation**
-  - 🛠️ [Funktionsweise](Dokumentation/Funktionsweise)
-  - 💡 [Beispiele](Dokumentation/Beispiele)
+  - 🛠️ Funktionsweise
+  - 💡 Beispiele
 - 🤝 **Beiträge**
-  - 👥 [Mitwirkende](Beiträge/Mitwirkende)
-  - 📝 [Richtlinien](Beiträge/Richtlinien)
+  - 👥 Mitwirkende
+  - 📝 Richtlinien
 - 📄 **[Lizenz](Lizenz📄)**
 - 🆘 **Support**
   - ❓ [FAQ](Support/FAQ)
-  - 🐞 [Probleme melden](Support/Probleme-melden)
+  - 🐞 Probleme melden
