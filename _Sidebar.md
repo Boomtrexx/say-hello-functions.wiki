@@ -8,5 +8,5 @@
   - 📝 Richtlinien
 - 📄 **[Lizenz](Lizenz📄)**
 - 🆘 **Support**
-  - ❓ [FAQ](Support/FAQ)
+  - ❓ FAQ
   - 🐞 Probleme melden
